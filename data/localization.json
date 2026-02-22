@@ -1,0 +1,26 @@
+{
+  "hu": {
+    "custom": {
+      "sample_label": "Minta"
+    },
+    "home": {
+      "local_visit_places": "Helyi látnivalók",
+      "attractions": "Helyi látnivalók"
+    },
+    "site": {
+      "capacity": "2-8 fő"
+    }
+  },
+  "en": {
+    "custom": {
+      "sample_label": "Sample"
+    },
+    "home": {
+      "local_visit_places": "Sightseeing",
+      "attractions": "Attractions"
+    },
+    "site": {
+      "capacity": "2-8 person"
+    }
+  }
+}

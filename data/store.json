@@ -1,0 +1,248 @@
+{
+  "theme": {
+    "primary": "#2d5a4a",
+    "secondary": "#f2efe6",
+    "accent": "#d97b2b",
+    "background": "#f8f5ef",
+    "text": "#1f2926"
+  },
+  "site": {
+    "name": "Endréd Vendégházacska",
+    "tagline": "Aktív kikapcsolódás családoknak a természet szívében",
+    "location": "Balatonendréd, Somogy vármegye",
+    "capacity": "2-8 fő",
+    "audience": "Családok, kis létszámú baráti társaságok, aktív párok",
+    "calmNotice": "Nyugodt, pihenésre fókuszáló vendégház - nem buliszállás",
+    "petFriendly": true,
+    "childFriendly": true
+  },
+  "logos": [
+    {
+      "name": "Helyi látnivalók",
+      "url": "/kikapcsolodas"
+    },
+    {
+      "name": "Családbarát",
+      "url": "/kikapcsolodas"
+    },
+    {
+      "name": "Természetjárás",
+      "url": "/kikapcsolodas"
+    },
+    {
+      "name": "Gasztro tippek",
+      "url": "/kikapcsolodas"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Kovács Andrea",
+      "rating": 5,
+      "text": "Csendes, tiszta és gyerekbarát hely, remek kiindulópont túrákhoz.",
+      "source": "Google"
+    },
+    {
+      "id": "t2",
+      "name": "Szabó Péter",
+      "rating": 5,
+      "text": "Pont azt kaptuk, amit kerestünk: nyugalom, természet és jól felszerelt ház.",
+      "source": "Facebook"
+    }
+  ],
+  "about": {
+    "intro": "Az Endréd Vendégházat azért hoztuk létre, hogy a Balaton közelében természetközeli, mégis kényelmes pihenést kínáljunk.",
+    "details": "Balatonendréd központjához közel, nyugodt környezetben található vendégházunk ideális aktív családoknak, kis baráti társaságoknak és pároknak.",
+    "size": "96 m2",
+    "layout": "Nappali + konyha, 3 háló, 2 fürdő, terasz",
+    "villagePitch": "Balatonendréd autentikus település, amely egyszerre kínál falusi nyugalmat és könnyű elérhetőséget a Balaton programjaihoz."
+  },
+  "attractions": [
+    {
+      "id": "a1",
+      "title": "Endrédi dombok",
+      "description": "Panorámás dombvidék rövid és közepes túrákkal.",
+      "tag": "termeszet"
+    },
+    {
+      "id": "a2",
+      "title": "Balatoni strandok",
+      "description": "15-20 percen belül több családbarát strand.",
+      "tag": "passziv"
+    },
+    {
+      "id": "a3",
+      "title": "Helyi építészeti értékek",
+      "description": "Templomok, régi présházak és falukép.",
+      "tag": "epiteszet"
+    }
+  ],
+  "houseActivities": [
+    {
+      "id": "h1",
+      "title": "Társasjáték csomag",
+      "description": "Családi és stratégiai játékok estére.",
+      "tag": "jatek"
+    },
+    {
+      "id": "h2",
+      "title": "Kerti sütés-főzés",
+      "description": "Bográcsozás és grillezés felszereléssel.",
+      "tag": "aktiv"
+    },
+    {
+      "id": "h3",
+      "title": "Nyugodt terasz",
+      "description": "Olvasáshoz és pihenéshez ideális.",
+      "tag": "passziv"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g1",
+      "title": "Homlokzat és kert",
+      "imageUrl": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "g2",
+      "title": "Nappali",
+      "imageUrl": "https://images.unsplash.com/photo-1617104551722-3b2d5136645f?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "g3",
+      "title": "Terasz",
+      "imageUrl": "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop"
+    }
+  ],
+  "relaxHighlights": [
+    {
+      "id": "r1",
+      "title": "Aktualitás: tavaszi túrahét",
+      "description": "Márciusban vezetett hétvégi túrák a környéken.",
+      "tag": "aktiv",
+      "imageUrl": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "r2",
+      "title": "Családi játékest",
+      "description": "Benti program esős napokra társasokkal és kvízzel.",
+      "tag": "jatek",
+      "imageUrl": "https://images.unsplash.com/photo-1511882150382-421056c89033?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "r3",
+      "title": "Csendes pihenőpontok",
+      "description": "Olvasósarkok és kerti pihenőrész.",
+      "tag": "passziv",
+      "imageUrl": "https://images.unsplash.com/photo-1472220625704-91e1462799b2?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "r4",
+      "title": "Természeti látnivalók",
+      "description": "Közeli tanösvények, kilátópontok, erdei útvonalak.",
+      "tag": "termeszet",
+      "imageUrl": "https://images.unsplash.com/photo-1482192505345-5655af888cc4?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "r5",
+      "title": "Építészeti kaland",
+      "description": "Környékbeli történelmi helyszínek és műemlékek.",
+      "tag": "epiteszet",
+      "imageUrl": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "18642d70-11d1-4bc9-afbe-dae24dbaa05d",
+      "slug": "tesztblog-04800",
+      "title": "TesztBlog",
+      "excerpt": "Teszt jelleg",
+      "content": "Tesztelés céljából létrehozott blogbejegyzés",
+      "tags": [
+        "teszt",
+        "valami"
+      ],
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Goat_face.jpg",
+      "featured": true,
+      "publishedAt": "2026-02-21T14:33:24.800Z"
+    },
+    {
+      "id": "b1",
+      "slug": "3-csaladbarat-program-balatonendreden",
+      "title": "3 családbarát program Balatonendréden",
+      "excerpt": "Rövid ötletek, ha gyerekekkel érkeztek hétvégére.",
+      "content": "Balatonendréd és környéke számos családbarát programot kínál. Túraútvonalak, kilátópontok és helyi élmények várnak benneteket.",
+      "tags": [
+        "család",
+        "természet"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1501555088652-021faa106b9b?q=80&w=1200&auto=format&fit=crop",
+      "featured": true,
+      "publishedAt": "2026-02-01T10:00:00.000Z"
+    }
+  ],
+  "contact": {
+    "email": "hello@endredvendeghaz.hu",
+    "phone": "+36 30 123 4567",
+    "facebook": "https://facebook.com/endredvendeghaz",
+    "instagram": "https://instagram.com/endredvendeghaz",
+    "address": "8613 Balatonendréd, Minta utca 1."
+  },
+  "booking": {
+    "bookingEnabled": true,
+    "source": "ntak-compatible-app-placeholder",
+    "promotionRules": [
+      {
+        "id": "p1",
+        "title": "3+1 akció",
+        "description": "3 éjszaka foglalásnál 1 ajándék éjszaka (szezonalitás szerint).",
+        "active": true
+      }
+    ],
+    "calendarNote": "Demo foglaltsági naptár: a végleges adatok külső foglalási rendszerből érkeznek."
+  },
+  "adminData": {
+    "stats": [],
+    "billingRecords": [
+      {
+        "id": "49c1adbe-6ccc-4ced-83a7-751d3aeb4fb8",
+        "invoiceNumber": "512412",
+        "partnerName": "31241",
+        "amount": 101000,
+        "currency": "HUF",
+        "status": "draft",
+        "issuedAt": "2012-12-12",
+        "dueAt": "2012-12-12",
+        "paidAt": "2012-11-12",
+        "note": "2141",
+        "createdAt": "2026-02-21T13:26:19.358Z"
+      },
+      {
+        "id": "c7e1b562-6523-4997-bec9-73c598f512bd",
+        "invoiceNumber": "12541212",
+        "partnerName": "Teszt Kft.",
+        "amount": 200000,
+        "currency": "HUF",
+        "status": "paid",
+        "issuedAt": "2025-10-10",
+        "dueAt": "2025-10-20",
+        "paidAt": "2025-10-25",
+        "note": "awf",
+        "createdAt": "2026-02-21T13:15:25.186Z"
+      },
+      {
+        "id": "069e8869-f39e-48aa-a810-610f99c32524",
+        "invoiceNumber": "125412",
+        "partnerName": "Teszt Kft.",
+        "amount": 100000,
+        "currency": "HUF",
+        "status": "issued",
+        "issuedAt": "2026-02-15",
+        "dueAt": "2026-02-15",
+        "paidAt": "2026-02-15",
+        "note": "Teszt",
+        "createdAt": "2026-02-21T13:10:19.753Z"
+      }
+    ]
+  }
+}
