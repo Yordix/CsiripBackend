@@ -10,7 +10,21 @@ import { swaggerSpec } from "./swagger.js";
 
 const app = express();
 
-app.use(cors({ origin: config.frontendOrigin }));
+app.use(
+  cors({
+    origin(origin, callback) {
+      // allow non-browser requests (curl, server-to-server)
+      if (!origin) return callback(null, true);
+
+      const normalized = String(origin).replace(/\/+$/, "");
+      if (config.frontendOrigins.includes(normalized)) {
+        return callback(null, true);
+      }
+
+      return callback(new Error(`Origin not allowed by CORS: ${origin}`));
+    }
+  })
+);
 app.use(express.json({ limit: "1mb" }));
 app.use(morgan("dev"));
 

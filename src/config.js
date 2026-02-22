@@ -2,9 +2,18 @@ import dotenv from "dotenv";
 
 dotenv.config();
 
+function normalizeOrigin(origin) {
+  return String(origin || "").trim().replace(/\/+$/, "");
+}
+
+const frontendOrigins = (process.env.FRONTEND_ORIGIN || "https://csirip.vercel.app,http://localhost:5173")
+  .split(",")
+  .map(normalizeOrigin)
+  .filter(Boolean);
+
 export const config = {
   port: Number(process.env.PORT || 4000),
-  frontendOrigin: process.env.FRONTEND_ORIGIN || "http://localhost:5173",
+  frontendOrigins,
   jwtSecret: process.env.JWT_SECRET || "change_this_secret",
   admin: {
     username: process.env.ADMIN_USERNAME || "admin",
